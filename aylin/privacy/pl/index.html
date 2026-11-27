@@ -354,7 +354,7 @@ footer {
   <main>
     <div class="legal-card">
 <h1>Polityka Prywatności aplikacji Aylin</h1>
-<p><strong>Data wejścia w życie:</strong> 1 października 2026 r. <strong>Deweloper / Administrator danych:</strong> omniport (Serhii Kolodiazhnyi, indywidualny programista, Ukraina) <strong>Kontakt:</strong> waw4303@gmail.com</p>
+<p><strong>Data wejścia w życie:</strong> 27 listopada 2026 r. <strong>Deweloper / Administrator danych:</strong> omniport (Serhii Kolodiazhnyi, indywidualny programista, Ukraina) <strong>Kontakt:</strong> waw4303@gmail.com</p>
 <hr>
 <h2>1. Wprowadzenie i fundamentalne zasady prywatności</h2>
 <p>Witamy w <strong>Aylin</strong> (identyfikator pakietu: <code>com.aylin.periodtracker</code>) – aplikacji mobilnej służącej do monitorowania cyklu menstruacyjnego, płodności i zdrowia reprodukcyjnego, stworzonej przez omniport („my”, „nas” lub „nasz”). Wierzymy, że informacje o zdrowiu reprodukcyjnym i intymnym należą do najbardziej wrażliwych danych osobowych i stanowią wyłączną własność użytkowniczki.</p>
@@ -362,7 +362,7 @@ footer {
 <ol>
 <li><strong>Brak kont użytkowników i serwerów dewelopera:</strong> Nie prowadzimy własnych serwerów baz danych ani systemów kont. Korzystanie z aplikacji nie wymaga podawania adresu e-mail, imienia, numeru telefonu ani logowania przez media społecznościowe.</li>
 <li><strong>Lokalne przechowywanie ze sprzętowym szyfrowaniem:</strong> Wszystkie wpisy cyklu, objawy, nastroje, pomiary temperatury, dane o współżyciu i notatki są zapisywane wyłącznie lokalnie w pamięci Twojego urządzenia w zaszyfrowanej bazie SQL chronionej sprzętowymi kluczami kryptograficznymi.</li>
-<li><strong>Pełna kontrola po stronie użytkowniczki:</strong> Kopia zapasowa w chmurze, integracja z Google Health Connect oraz eksport danych są funkcjami całkowicie opcjonalnymi i uruchamianymi wyłącznie na Twoje żądanie. W każdej chwili możesz bezpowrotnie usunąć wszystkie dane z urządzenia jedną operacją.</li>
+<li><strong>Pełna kontrola po stronie użytkowniczki:</strong> Kopia zapasowa w chmurze oraz eksport danych są funkcjami całkowicie opcjonalnymi i uruchamianymi wyłącznie na Twoje żądanie. W każdej chwili możesz bezpowrotnie usunąć wszystkie dane z urządzenia jedną operacją.</li>
 </ol>
 <p>Niniejsza Polityka Prywatności wyjaśnia, jakie dane są przetwarzane w aplikacji Aylin, jak są chronione oraz jakie uprawnienia przysługują użytkowniczce na gruncie Ogólnego Rozporządzenia o Ochronie Danych Unii Europejskiej (RODO / GDPR), przepisów brytyjskich (UK GDPR) oraz ustawy CCPA/CPRA.</p>
 <hr>
@@ -384,9 +384,14 @@ footer {
 <li><strong>Antykoncepcja i leki:</strong> Rejestrowanie przyjmowania pigułek antykoncepcyjnych, plastrów, krążków, zastrzyków, wkładek domacicznych (IUD) oraz notatki o zażywanych lekach i witaminach.</li>
 <li><strong>Aktywność intymna:</strong> Opcjonalne oznaczenia zbliżeń zabezpieczonych lub niezabezpieczonych. Ta sekcja może zostać całkowicie ukryta po włączeniu trybu <strong>Simple Mode</strong>.</li>
 <li><strong>Tryby etapów życia:</strong></li>
-<li><em>Tryb ciąży:</em> Przewidywany termin porodu, wiek ciążowy, licznik ruchów dziecka, stoper skurczów porodowych, kontrola masy ciała.</li>
+<li><em>Tryb ciąży:</em> Przewidywany termin porodu, wiek ciążowy i kontrola masy ciała.</li>
 <li><em>Tryb perimenopauzy:</em> Uderzenia gorąca, nocne poty, nieregularności cyklu i wahania nastroju.</li>
 <li><strong>Ustawienia i bezpieczeństwo:</strong> Wybrany motyw kolorystyczny, jednostki miar (°C/°F, kg/funty), harmonogramy przypomnień, skrót kodu PIN oraz wybrana ikona kamuflażu.</li>
+<li><strong>Dziennik bólu i migreny (opcjonalnie):</strong> Wpisy bólu (data, intensywność w Twojej własnej skali 0–10, okolice ciała, typ bólu, wpływ na dzień, wyzwalacze, np. podczas seksu — ukryte w <strong>Simple Mode</strong> — leki i ulga, opcjonalna notatka) oraz wpisy migreny menstruacyjnej (aura, czas trwania, intensywność, leki i ulga, opcjonalna notatka).</li>
+<li><strong>Szczegóły obfitego krwawienia:</strong> Opcjonalne dzienne szczegóły miesiączki — liczba podpasek i tamponów, wielkość skrzepów oraz czy trzeba było zmieniać zabezpieczenie co godzinę (zalewanie).</li>
+<li><strong>Pakiet na wizytę:</strong> Data i temat wizyty, Twoje pytania do lekarza (także dodane samodzielnie) oraz notatki tekstowe przed wizytą i po niej.</li>
+<li><strong>Dziennik nastroju (opcjonalnie):</strong> Twoje odpowiedzi tekstowe na codzienne pytania o nastrój.</li>
+<li><strong>Status menopauzy i przypomnienia o badaniach:</strong> Potwierdzony przez Ciebie status menopauzy, zaplanowana kontrola (nazwa i data) oraz jej przypomnienie.</li>
 </ul>
 <hr>
 <h2>4. Architektura bezpieczeństwa lokalnego</h2>
@@ -408,7 +413,7 @@ footer {
 <li><strong>Przetwarzane dane:</strong> Pakiet Google Mobile Ads SDK może przetwarzać pseudonimowe identyfikatory urządzenia (np. Google Advertising ID / GAID), przybliżoną lokalizację na podstawie adresu IP, dane interakcji z aplikacją oraz dane diagnostyczne zgodnie z Polityką prywatności Google i wytycznymi Play Data Disclosure.</li>
 <li><strong>Zgoda i wymagania prawne (UMP):</strong> W regionach wymagających uprzedniej zgody (w tym w EOG i Wielkiej Brytanii) przed wysłaniem zapytań reklamowych wyświetlany jest formularz platformy Google UMP w celu pozyskania wymaganej prawem zgody.</li>
 <li><strong>Całkowita izolacja danych medycznych:</strong> Żadne dane o cyklu, objawach, płodności ani życiu intymnym nie są nigdy przekazywane do Google AdMob ani partnerów reklamowych.</li>
-<li><strong>Wyłączenie reklam:</strong> Zakup opcji „Usuń reklamy” lub posiadanie aktywnej subskrypcji Aylin Premium trwale blokuje wszelkie odwołania do biblioteki reklamowej.</li>
+<li><strong>Wyłączenie reklam:</strong> Użytkowniczki, które zakupiły jednorazową opcję „Usuń reklamy” lub posiadają aktywną subskrypcję Aylin Premium, nie otrzymują żadnych żądań reklamowych (wszystkie żądania banerów, reklam pełnoekranowych i reklam z nagrodą są trwale wyłączone).</li>
 </ul>
 <h3>5.2 System płatności Google Play (Google Play Billing)</h3>
 <ul>
@@ -421,41 +426,20 @@ footer {
 <li><strong>Zasada działania:</strong> Funkcja jest domyślnie wyłączona. Po włączeniu aplikacja łączy się z Twoim prywatnym Dyskiem Google przez Google Sign-In i umieszcza pliki wyłącznie w ukrytym folderze danych aplikacji (<code>appDataFolder</code>).</li>
 <li><strong>Szyfrowanie:</strong> Archiwa są szyfrowane algorytmem AES-GCM przed wysłaniem. Automatyczne kopie są szyfrowane kluczem urządzenia, a kopie ręczne – hasłem nadanym przez użytkowniczkę. omniport nie ma dostępu do Twojego konta Google ani plików kopii.</li>
 </ul>
-<h3>5.4 Google Health Connect (Opcjonalnie)</h3>
-<ul>
-<li><strong>Cel:</strong> Dwukierunkowa synchronizacja danych cyklu i parametrów organizmu z innymi kompatybilnymi aplikacjami zdrowotnymi na urządzeniu.</li>
-<li><strong>Szczegółowa kontrola uprawnień:</strong> Integracja jest całkowicie opcjonalna i domyślnie nieaktywna. Zgody na odczyt i zapis przyznaje się lub cofa indywidualnie dla każdego typu danych w oknie systemowym Androida.</li>
-<li><strong>Obsługiwane typy danych:</strong></li>
-<li><em>Przepływ menstruacyjny i okresy:</em> Odczyt i zapis intensywności krwawienia oraz dat cyklu.</li>
-<li><em>Podstawowa temperatura ciała:</em> Odczyt i zapis porannych pomiarów temperatury.</li>
-<li><em>Masa ciała:</em> Odczyt i zapis wagi.</li>
-<li><em>Czas trwania snu:</em> Wyłącznie odczyt całkowitej długości snu (Aylin nie zapisuje sesji snu w Health Connect).</li>
-<li><em>Śluz szyjkowy i testy owulacyjne:</em> Odczyt i zapis wskaźników płodności (opcjonalnie).</li>
-<li><em>Aktywność seksualna:</em> Odczyt i zapis zbliżeń (opcjonalnie; domyślnie wyłączone, ukryte w trybie Simple Mode).</li>
-</ul>
 <hr>
-<h2>6. Zgodność z wytycznymi Google Health Connect i zasada ograniczonego użycia (Limited Use)</h2>
-<p>Wykorzystanie danych uzyskanych za pośrednictwem Google Health Connect spełnia wszystkie wymagania <strong>Zasad dotyczących uprawnień Google Health Connect</strong>, w tym wymogi <strong>Ograniczonego Użycia (Limited Use)</strong>:</p>
-<ol>
-<li><strong>Wyłącznie bezpośrednie funkcje aplikacji:</strong> Dane z Health Connect są wykorzystywane jedynie do realizacji i ulepszania bezpośrednich funkcji Aylin (obliczanie długości cyklu, prognozowanie okresu i owulacji, wykresy statystyczne).</li>
-<li><strong>Zakaz udostępniania podmiotom trzecim:</strong> Nie przekazujemy danych Health Connect stronom trzecim, chyba że jest to konieczne do realizacji funkcji za Twoją wyraźną zgodą, wynika z przepisów prawa lub następuje w ramach autoryzowanych przekształceń własnościowych.</li>
-<li><strong>Zakaz celów reklamowych:</strong> Dane z Health Connect nigdy nie są wykorzystywane ani udostępniane podmiotom trzecim do celów reklamowych, targetowania ani remarketingu.</li>
-<li><strong>Zakaz sprzedaży danych:</strong> W żadnym wypadku nie sprzedajemy ani nie monetyzujemy danych z Health Connect.</li>
-<li><strong>Zakaz trenowania modeli SI/AI:</strong> Dane z Health Connect nie są wykorzystywane do trenowania ani ulepszania modeli sztucznej inteligencji lub uczenia maszynowego.</li>
-<li><strong>Zakaz dostępu ludzi:</strong> Dostęp pracowników lub innych osób do danych Health Connect jest surowo zabroniony, z wyjątkiem sytuacji uzyskania Twojej uprzedniej wyraźnej zgody na potrzeby wsparcia technicznego, badania incydentów bezpieczeństwa lub nakazu prawnego.</li>
-</ol>
+<h2>6. Synchronizacja z Health Connect i dane zdrowotne</h2>
+<p>Aylin nie integruje się z Google Health Connect, nie żąda żadnych uprawnień <code>android.permission.health.*</code> oraz nie odczytuje ani nie zapisuje danych w Google Health Connect.</p>
 <hr>
-<h2>7. Ochrona prywatności dzieci</h2>
-<p>Aylin to aplikacja dla osób monitorujących cykl biologiczny. Aplikacja <strong>nie jest przeznaczona dla dzieci poniżej 13 roku życia</strong>.</p>
-<p>Świadomie nie zbieramy danych od osób poniżej 13 roku życia. W przypadku powzięcia wiadomości, że osoba małoletnia poniżej 13 lat korzysta z aplikacji bez zgody opiekunów prawnych, prosimy o kontakt pod adresem waw4303@gmail.com w celu uzyskania instrukcji całkowitego skasowania danych z urządzenia.</p>
+<h2>7. Wymagania wiekowe i ochrona prywatności dzieci</h2>
+<p>Aylin jest przeznaczona dla osób dorosłych w wieku <strong>18 lat i starszych</strong> i <strong>nie jest skierowana do dzieci ani osób małoletnich poniżej 18 roku życia</strong>.</p>
+<p>Świadomie nie gromadzimy, nie żądamy ani nie zabiegamy o dane osobowe osób poniżej 18 roku życia. Jeśli uważasz, że osoba małoletnia poniżej 18 roku życia wprowadziła dane osobowe na urządzeniu, skontaktuj się z nami pod adresem waw4303@gmail.com, abyśmy mogli przekazać instrukcje dotyczące całkowitego usunięcia wszystkich danych aplikacji z urządzenia.</p>
 <hr>
 <h2>8. Przechowywanie, eksport i całkowite usuwanie danych</h2>
 <p>Użytkowniczka zachowuje całkowitą władzę nad swoimi danymi:</p>
 <ul>
 <li><strong>Przechowywanie lokalne:</strong> Dane pozostają w urządzeniu do momentu manualnego skasowania poszczególnych wpisów, wykonania pełnego resetu lub odinstalowania aplikacji.</li>
 <li><strong>Eksport:</strong> W dowolnej chwili możesz wyeksportować swoje zapisy jako zaszyfrowane archiwum Aylin, plik CSV, plik kalendarza iCalendar (.ics) lub wygenerować raport PDF dla lekarza.</li>
-<li><strong>Całkowite usunięcie („Usuń wszystkie dane”):</strong> W Ustawieniach funkcja „Usuń wszystkie dane” natychmiastowo i bezpowrotnie niszczy lokalną bazę SQLCipher, usuwa klucze z Keystore i przywraca aplikację do stanu początkowego.</li>
-<li><strong>Odłączenie Health Connect:</strong> Możesz odłączyć synchronizację w Ustawieniach. Opcja „Odłącz i usuń zsynchronizowane dane” usuwa z repozytorium Health Connect wszystkie rekordy uprzednio zapisane przez Aylin.</li>
+<li><strong>Całkowite usunięcie („Usuń wszystkie dane”):</strong> Przejście do Ustawienia > Kopia zapasowa i wybranie „Usuń wszystkie dane” czyści lokalną bazę danych SQLCipher, lokalne ustawienia oraz pliki aplikacji za pomocą systemowego czyszczenia danych aplikacji Android (oraz opcjonalnie usuwa kopie zapasowe Aylin przechowywane w Twoim folderze <code>appDataFolder</code> na Dysku Google, jeśli wybierzesz tę opcję).</li>
 </ul>
 <hr>
 <h2>9. Prawa użytkowniczki (RODO / GDPR, CCPA/CPRA)</h2>
@@ -465,7 +449,7 @@ footer {
 <li><strong>Prawo dostępu i przenoszenia danych (art. 15, 20 RODO):</strong> Wgląd we wszystkie dane na ekranach aplikacji oraz możliwość ich eksportu w formatach otwartych (CSV, ICS, PDF).</li>
 <li><strong>Prawo do sprostowania (art. 16 RODO):</strong> Edycja dowolnego wpisu, daty czy objawu w kalendarzu.</li>
 <li><strong>Prawo do usunięcia danych („prawo do bycia zapomnianym”, art. 17 RODO):</strong> Usuwanie pojedynczych wpisów lub całościowe skasowanie bazy przez opcję „Usuń wszystkie dane”.</li>
-<li><strong>Prawo do cofnięcia zgody (art. 7 RODO):</strong> Wycofanie zgody na reklamy spersonalizowane UMP, synchronizację Health Connect lub kopię Drive w dowolnym momencie w ustawieniach.</li>
+<li><strong>Prawo do cofnięcia zgody (art. 7 RODO):</strong> Wycofanie zgody na reklamy spersonalizowane UMP lub kopię Drive w dowolnym momencie w ustawieniach.</li>
 <li><strong>Prawo wniesienia skargi (art. 77 RODO):</strong> Możliwość złożenia skargi do właściwego organu nadzorczego (w Polsce: Prezes Urzędu Ochrony Danych Osobowych – PUODO).</li>
 </ul>
 <h3>9.2 Mieszkańcy Kalifornii (CCPA / CPRA)</h3>
@@ -480,7 +464,7 @@ footer {
 <h2>10. Zgodność z deklaracją Google Play Data Safety</h2>
 <p>Treść niniejszej Polityki jest w pełni spójna z deklaracją <strong>Google Play Data Safety</strong> dla aplikacji Aylin:</p>
 <ul>
-<li><strong>Dane o zdrowiu i sprawności:</strong> Przechowywane lokalnie w zaszyfrowanej bazie; przekazywane poza urządzenie wyłącznie w przypadku dobrowolnego włączenia Dysku Google lub Health Connect.</li>
+<li><strong>Dane o zdrowiu i sprawności:</strong> Przechowywane lokalnie w zaszyfrowanej bazie; przesyłane na zewnątrz wyłącznie w przypadku dobrowolnego włączenia kopii na Dysku Google.</li>
 <li><strong>Informacje finansowe:</strong> Przetwarzane wyłącznie za pośrednictwem platformy Google Play Billing.</li>
 <li><strong>Identyfikatory urządzenia:</strong> Pseudonimowe identyfikatory reklamowe przetwarzane wyłącznie przez Google Mobile Ads / UMP w bezpłatnej wersji z reklamami.</li>
 <li><strong>Szyfrowanie w spoczynku i w transmisji:</strong> Dane lokalne są zabezpieczone 256-bitowym szyfrowaniem AES (SQLCipher/Keystore). Połączenia zewnętrzne wykorzystują bezpieczny protokół HTTPS/TLS.</li>

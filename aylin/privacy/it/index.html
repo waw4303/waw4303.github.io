@@ -354,7 +354,7 @@ footer {
   <main>
     <div class="legal-card">
 <h1>Informativa sulla Privacy di Aylin</h1>
-<p><strong>Data di entrata in vigore:</strong> 1 ottobre 2026 <strong>Sviluppatore / Titolare del trattamento:</strong> omniport (Serhii Kolodiazhnyi, sviluppatore individuale, Ucraina) <strong>Contatto:</strong> waw4303@gmail.com</p>
+<p><strong>Data di entrata in vigore:</strong> 27 novembre 2026 <strong>Sviluppatore / Titolare del trattamento:</strong> omniport (Serhii Kolodiazhnyi, sviluppatore individuale, Ucraina) <strong>Contatto:</strong> waw4303@gmail.com</p>
 <hr>
 <h2>1. Introduzione e principi fondamentali di riservatezza</h2>
 <p>Benvenuta in <strong>Aylin</strong> (identificativo del pacchetto: <code>com.aylin.periodtracker</code>), applicazione mobile per il monitoraggio del ciclo mestruale, della fertilità e della salute riproduttiva sviluppata da omniport («noi», «nostro» o «ci»). Riteniamo che le informazioni relative alla salute intima e riproduttiva siano tra i dati personali più sensibili e appartengano unicamente all'utente.</p>
@@ -362,7 +362,7 @@ footer {
 <ol>
 <li><strong>Nessun account utente e nessun server del titolare:</strong> Non gestiamo server remoti di banche dati né richiediamo registrazioni. Per utilizzare l'applicazione non occorre inserire indirizzi e-mail, nomi, numeri di telefono o credenziali social.</li>
 <li><strong>Archiviazione locale con crittografia hardware:</strong> Tutte le annotazioni sul ciclo, i sintomi, gli stati d'animo, la temperatura, l'attività intima e le note personali sono memorizzate esclusivamente sul dispositivo dell'utente, all'interno di un database SQL cifrato protetto da chiavi crittografiche hardware.</li>
-<li><strong>Controllo esclusivo da parte dell'utente:</strong> I backup su cloud, la sincronizzazione con Google Health Connect e l'esportazione dei file sono opzioni puramente facoltative, attivate esclusivamente su scelta dell'utente. È possibile cancellare tutti i dati dal dispositivo in qualunque momento con una sola azione.</li>
+<li><strong>Controllo esclusivo da parte dell'utente:</strong> I backup su cloud e l'esportazione dei file sono opzioni puramente facoltative, attivate esclusivamente su scelta dell'utente. È possibile cancellare tutti i dati dal dispositivo in qualunque momento con una sola azione.</li>
 </ol>
 <p>La presente Informativa sulla Privacy descrive quali dati vengono elaborati nell'applicazione Aylin, come vengono custoditi e quali diritti spettano all'utente ai sensi del Regolamento Generale sulla Protezione dei Dati dell'Unione Europea (GDPR), dell'ordinamento britannico (UK GDPR) e della normativa CCPA/CPRA.</p>
 <hr>
@@ -384,9 +384,14 @@ footer {
 <li><strong>Contraccezione e terapie farmacologiche:</strong> Assunzione di pillole contraccettive, cerotti, anelli vaginali, iniezioni, promemoria per spirale (IUD) e note su integratori e medicinali.</li>
 <li><strong>Attività intima:</strong> Annotazioni facoltative sui rapporti protetti o non protetti. Tale sezione può essere interamente nascosta abilitando la modalità <strong>Simple Mode</strong>.</li>
 <li><strong>Modalità per fasi di vita:</strong></li>
-<li><em>Modalità Gravidanza:</em> Data presunta del parto, settimana di gestazione, contacalci, timer delle contrazioni e monitoraggio del peso.</li>
+<li><em>Modalità Gravidanza:</em> Data presunta del parto, settimana di gestazione e monitoraggio del peso.</li>
 <li><em>Modalità Perimenopausa:</em> Vampate di calore, sudorazioni notturne, irregolarità del ciclo e sbalzi d'umore.</li>
 <li><strong>Impostazioni e sicurezza dell'applicazione:</strong> Tema cromatico, unità di misura (°C/°F, kg/lb), orari dei promemoria, hash del codice PIN e icona di camuffamento selezionata.</li>
+<li><strong>Diario di dolore ed emicrania (opzionale):</strong> Voci di dolore (data, intensità sulla tua scala personale 0–10, zone del corpo, tipo di dolore, impatto sulla giornata, fattori scatenanti come durante i rapporti sessuali — nascosti in <strong>Simple Mode</strong> — farmaci e sollievo, nota opzionale) e voci di emicrania mestruale (aura, durata, intensità, farmaci e sollievo, nota opzionale).</li>
+<li><strong>Dettagli di sanguinamento abbondante:</strong> Dettagli giornalieri opzionali del ciclo — numero di assorbenti e tamponi, dimensione dei coaguli e se la protezione andava cambiata ogni ora (flooding).</li>
+<li><strong>Pacchetto per la visita:</strong> La data e il motivo della visita, le tue domande al medico (comprese quelle che aggiungi tu) e note a testo libero prima e dopo la visita.</li>
+<li><strong>Diario dell'umore (opzionale):</strong> Le tue risposte a testo libero alle domande quotidiane sull'umore.</li>
+<li><strong>Stato di menopausa e promemoria di controllo:</strong> Lo stato di menopausa confermato da te, il controllo programmato (nome e data) e la relativa impostazione di promemoria.</li>
 </ul>
 <hr>
 <h2>4. Architettura di sicurezza locale</h2>
@@ -408,7 +413,7 @@ footer {
 <li><strong>Dati elaborati:</strong> L'SDK Google Mobile Ads può trattare identificatori pseudonimi del dispositivo (quali l'identificatore pubblicitario Google / GAID), posizione approssimativa derivata dall'indirizzo IP, dati di interazione e diagnostica tecnica, in conformità alle norme sulla privacy di Google e alle linee guida Play Data Disclosure.</li>
 <li><strong>Consenso e conformità normativa (UMP):</strong> Nelle giurisdizioni in cui è richiesto il consenso preventivo per legge (tra cui SEE e Regno Unito), viene mostrato il banner di consenso della piattaforma Google UMP prima dell'inoltro delle richieste pubblicitarie per acquisire l'autorizzazione necessaria.</li>
 <li><strong>Totale separazione dei dati sanitari:</strong> Nessun dato sul ciclo, sui sintomi o sull'intimità viene mai trasmesso a Google AdMob o a reti pubblicitarie affiliate.</li>
-<li><strong>Rimozione della pubblicità:</strong> Con l'acquisto dell'opzione «Rimuovi pubblicità» o la sottoscrizione di un abbonamento attivo ad Aylin Premium, tutte le chiamate all'SDK pubblicitario vengono completamente e permanentemente disattivate.</li>
+<li><strong>Rimozione della pubblicità:</strong> Gli utenti che acquistano l'opzione una tantum «Rimuovi pubblicità» o mantengono un abbonamento attivo ad Aylin Premium non ricevono richieste pubblicitarie (tutte le richieste di banner, annunci interstiziali e annunci con ricompensa sono disattivate permanentemente).</li>
 </ul>
 <h3>5.2 Google Play In-App Billing</h3>
 <ul>
@@ -421,41 +426,19 @@ footer {
 <li><strong>Funzionamento:</strong> Disattivato per impostazione predefinita. Se attivato, l'app si connette all'account Google Drive dell'utente tramite Google Sign-In e archivia i file unicamente nella cartella nascosta dedicata all'applicazione (<code>appDataFolder</code>).</li>
 <li><strong>Crittografia:</strong> I file vengono cifrati con algoritmo AES-GCM prima dell'upload. I backup automatici sfruttano una chiave derivata dall'hardware del dispositivo; i backup manuali sono protetti da password impostata dall'utente. omniport non possiede alcun accesso ai dati memorizzati su Google Drive.</li>
 </ul>
-<h3>5.4 Google Health Connect (Facoltativo)</h3>
-<ul>
-<li><strong>Finalità:</strong> Sincronizzazione bidirezionale dei dati del ciclo e dei parametri fisici con altre applicazioni sanitarie compatibili presenti sul dispositivo.</li>
-<li><strong>Controllo puntuale dei permessi:</strong> Integrazione completamente facoltativa e disattivata per impostazione predefinita. L'utente concede o revoca singolarmente i permessi di lettura e scrittura per ogni categoria di dato attraverso l'interfaccia di sistema Android.</li>
-<li><strong>Tipologie di dati supportate:</strong></li>
-<li><em>Flusso e periodi mestruali:</em> Lettura e scrittura di intensità delle perdite e date del ciclo.</li>
-<li><em>Temperatura basale:</em> Lettura e scrittura dei valori rilevati al risveglio.</li>
-<li><em>Peso corporeo:</em> Lettura e scrittura dei valori ponderali.</li>
-<li><em>Durata del sonno:</em> Sola lettura della durata complessiva del riposo (Aylin non scrive sessioni di sonno su Health Connect).</li>
-<li><em>Muco cervicale e test di ovulazione:</em> Lettura e scrittura degli indicatori di fertilità (opzionale).</li>
-<li><em>Attività sessuale:</em> Lettura e scrittura delle date dei rapporti intimi (opzionale, disattivata per impostazione predefinita e nascosta in Simple Mode).</li>
-</ul>
+<h2>6. Sincronizzazione con Health Connect e dati sanitari</h2>
+<p>Aylin non si integra con Google Health Connect, non richiede alcun permesso <code>android.permission.health.*</code> e non legge né scrive dati in Google Health Connect.</p>
 <hr>
-<h2>6. Conformità alle norme di Google Health Connect e clausola di utilizzo limitato (Limited Use)</h2>
-<p>Il trattamento dei dati ottenuti tramite Google Health Connect è rigorosamente conforme alla <strong>Policy sui permessi di Google Health Connect</strong>, compresi i requisiti di <strong>Utilizzo Limitato (Limited Use)</strong>:</p>
-<ol>
-<li><strong>Destinazione esclusiva alle funzionalità per l'utente:</strong> I dati ricavati da Health Connect vengono adoperati unicamente per consentire e migliorare le funzionalità dirette di Aylin (calcolo della durata dei cicli, stima delle mestruazioni e dell'ovulazione, grafici di andamento).</li>
-<li><strong>Divieto di cessione a terzi:</strong> Non cediamo i dati di Health Connect a soggetti terzi, eccetto qualora strettamente indispensabile per erogare le funzionalità su espresso consenso dell'utente, per adempiere a obblighi di legge o nell'ambito di operazioni straordinarie societarie autorizzate.</li>
-<li><strong>Divieto di utilizzo pubblicitario:</strong> I dati di Health Connect non sono mai utilizzati né ceduti a terze parti a fini promozionali, di marketing mirato o retargeting.</li>
-<li><strong>Divieto di vendita dei dati sanitari:</strong> Non vendiamo né monetizziamo i dati provenienti da Health Connect in alcuna circostanza.</li>
-<li><strong>Divieto di addestramento di modelli di intelligenza artificiale:</strong> I dati di Health Connect non vengono impiegati per addestrare o affinare modelli di intelligenza artificiale o machine learning.</li>
-<li><strong>Divieto di accesso umano:</strong> È tassativamente vietato a dipendenti o collaboratori visionare i dati di Health Connect, salvo esplicito consenso dell'utente per finalità di assistenza tecnica, indagini su violazioni della sicurezza o imposizioni vincolanti di legge.</li>
-</ol>
-<hr>
-<h2>7. Tutela dei minori</h2>
-<p>Aylin è progettata per persone che intendono monitorare il proprio ciclo biologico. L'applicazione <strong>non è destinata a minori di 13 anni</strong>.</p>
-<p>Non raccogliamo intenzionalmente dati appartenenti a minori di 13 anni. Qualora si riscontri che un minore di 13 anni ha inserito dati senza il consenso genitoriale, è possibile contattarci a waw4303@gmail.com per ottenere le indicazioni relative alla cancellazione integrale dei dati dal dispositivo.</p>
+<h2>7. Requisito di età e tutela dei minori</h2>
+<p>Aylin è destinata ad adulti di età pari o superiore a <strong>18 anni</strong> e <strong>non è rivolta a bambini o minori di 18 anni</strong>.</p>
+<p>Non raccogliamo, richiediamo né sollecitiamo intenzionalmente dati personali da persone di età inferiore a 18 anni. Qualora si ritenga che un minore di 18 anni abbia inserito dati personali su un dispositivo, è possibile contattarci a waw4303@gmail.com affinché possiamo fornire indicazioni su come cancellare tutti i dati dell'applicazione dal dispositivo.</p>
 <hr>
 <h2>8. Conservazione, esportazione e cancellazione totale dei dati</h2>
 <p>L'utente dispone del pieno controllo sui propri dati:</p>
 <ul>
 <li><strong>Conservazione locale:</strong> I dati restano custoditi nel dispositivo fino a eventuale rimozione manuale dei singoli record, cancellazione totale o disinstallazione dell'applicazione.</li>
 <li><strong>Esportazione:</strong> È possibile esportare in ogni momento il proprio archivio in formato cifrato proprietario di Aylin, in file CSV aperto, in formato calendario iCalendar (.ics) o generare un report PDF riassuntivo per il medico.</li>
-<li><strong>Cancellazione definitiva («Elimina tutti i dati»):</strong> All'interno delle Impostazioni, la voce «Elimina tutti i dati» distrugge all'istante e in modo irreversibile il database protetto SQLCipher, elimina le chiavi dal Keystore e ripristina l'applicazione allo stato iniziale.</li>
-<li><strong>Disconnessione da Health Connect:</strong> È possibile disattivare la sincronizzazione con Health Connect nelle impostazioni. La voce «Disconnetti ed elimina dati sincronizzati» rimuove da Health Connect tutte le informazioni precedentemente scritte da Aylin.</li>
+<li><strong>Cancellazione definitiva («Elimina tutti i dati»):</strong> Accedendo a Impostazioni > Backup e selezionando «Elimina tutti i dati», vengono cancellati il database locale SQLCipher, le preferenze locali e i file dell'applicazione tramite la cancellazione dei dati dell'applicazione di Android (e, se si seleziona tale opzione, vengono eliminati anche i backup di Aylin archiviati nella cartella <code>appDataFolder</code> di Google Drive).</li>
 </ul>
 <hr>
 <h2>9. Diritti degli interessati (GDPR, UK GDPR, CCPA/CPRA)</h2>
@@ -464,7 +447,7 @@ footer {
 <li><strong>Diritto di accesso e portabilità (artt. 15, 20 GDPR):</strong> Possibilità di visionare i dati nell'app ed esportarli in formati interoperabili (CSV, ICS, PDF).</li>
 <li><strong>Diritto di rettifica (art. 16 GDPR):</strong> Possibilità di modificare in qualsiasi momento ogni annotazione o data nel calendario.</li>
 <li><strong>Diritto alla cancellazione (art. 17 GDPR):</strong> Rimozione di singoli elementi o cancellazione integrale della memoria applicativa tramite «Elimina tutti i dati».</li>
-<li><strong>Diritto di revoca del consenso (art. 7 GDPR):</strong> Facoltà di ritirare in ogni istante le autorizzazioni accordate (preferenze annunci UMP, sincronizzazione Health Connect, backup Drive).</li>
+<li><strong>Diritto di revoca del consenso (art. 7 GDPR):</strong> Facoltà di ritirare in ogni istante le autorizzazioni accordate (preferenze annunci UMP, backup Drive).</li>
 <li><strong>Diritto di reclamo (art. 77 GDPR):</strong> Facoltà di presentare reclamo all'Autorità Garante per la protezione dei dati personali competente.</li>
 </ul>
 <p>Poiché omniport non conserva dati su server proprietari, l'utente può esercitare tali diritti direttamente e autonomamente all'interno dell'applicazione. Per ogni informazione, scrivere a waw4303@gmail.com.</p>
@@ -472,7 +455,7 @@ footer {
 <h2>10. Conformità alla sezione Sicurezza dei Dati di Google Play</h2>
 <p>La presente informativa è del tutto conforme alle dichiarazioni rese nel modulo <strong>Google Play Data Safety</strong> per Aylin:</p>
 <ul>
-<li><strong>Dati sanitari e biometrici:</strong> Memorizzati localmente in database protetto; condivisi all'esterno solo in caso di attivazione volontaria da parte dell'utente (Google Drive, Health Connect).</li>
+<li><strong>Dati sanitari e biometrici:</strong> Memorizzati localmente in database protetto; condivisi all'esterno solo in caso di attivazione volontaria del backup su Google Drive da parte dell'utente.</li>
 <li><strong>Dati finanziari:</strong> Gestiti con esclusività dalla piattaforma Google Play Billing.</li>
 <li><strong>Identificativi del dispositivo:</strong> Identificativi pseudonimi trattati unicamente da Google Mobile Ads / UMP nella versione con annunci.</li>
 <li><strong>Crittografia:</strong> Dati a riposo protetti con AES-256 (SQLCipher/Keystore). Collegamenti di rete esterni protetti da protocolli cifrati HTTPS/TLS.</li>

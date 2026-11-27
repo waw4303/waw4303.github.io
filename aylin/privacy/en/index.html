@@ -354,7 +354,7 @@ footer {
   <main>
     <div class="legal-card">
 <h1>Privacy Policy for Aylin</h1>
-<p><strong>Effective Date:</strong> 1 October 2026 <strong>Developer / Controller:</strong> omniport (Serhii Kolodiazhnyi, individual developer, Ukraine) <strong>Contact:</strong> waw4303@gmail.com</p>
+<p><strong>Effective Date:</strong> 27 November 2026 <strong>Developer / Controller:</strong> omniport (Serhii Kolodiazhnyi, individual developer, Ukraine) <strong>Contact:</strong> waw4303@gmail.com</p>
 <hr>
 <h2>1. Introduction & Core Privacy Principles</h2>
 <p>Welcome to <strong>Aylin</strong> (package: <code>com.aylin.periodtracker</code>), an intuitive menstrual cycle, fertility, and reproductive health tracker developed by omniport ("we", "us", or "our"). We believe that your intimate reproductive and personal health data is among the most sensitive information you possess, and it belongs solely to you.</p>
@@ -362,7 +362,7 @@ footer {
 <ol>
 <li><strong>No Accounts, No Tracking Servers:</strong> We do not operate our own database servers or user accounts. You never register an email address, username, phone number, or social media profile to use the app.</li>
 <li><strong>Local-First & Hardware-Encrypted Storage:</strong> All your cycle logs, symptoms, moods, temperatures, intimacy records, and personal notes are stored locally on your device inside an encrypted SQL database protected by hardware-backed cryptographic keys.</li>
-<li><strong>You Control Your Data:</strong> Cloud backups, Health Connect integration, and data exports are strictly opt-in and controlled entirely by you. You can wipe all data from your device at any moment with a single action.</li>
+<li><strong>You Control Your Data:</strong> Cloud backups and data exports are strictly opt-in and controlled entirely by you. You can wipe all data from your device at any moment with a single action.</li>
 </ol>
 <p>This Privacy Policy explains what data is processed when you use Aylin, how it is handled, and your rights under applicable privacy laws, including the European Union General Data Protection Regulation (GDPR), the UK GDPR, and the California Consumer Privacy Act (CCPA/CPRA).</p>
 <hr>
@@ -384,9 +384,17 @@ footer {
 <li><strong>Contraception & Medications:</strong> Pill tracking, patches, vaginal rings, injections, IUD reminders, and medication/supplement dosage notes.</li>
 <li><strong>Intimate Activity:</strong> Optional protected or unprotected intimacy records. This feature can be hidden completely by enabling <strong>Simple Mode</strong>.</li>
 <li><strong>Life Stage Logs:</strong></li>
-<li><em>Pregnancy Mode:</em> Estimated due date, gestational age, kick counter logs, contraction timer logs, and maternal weight.</li>
+<li><em>Pregnancy Mode:</em> Estimated due date, gestational age, and maternal weight.</li>
 <li><em>Perimenopause Mode:</em> Hot flashes, night sweats, cycle irregularities, and mood shifts.</li>
 <li><strong>Application Preferences & Security Settings:</strong> Selected color theme, units of measurement (Celsius/Fahrenheit, kg/lbs), reminder schedules, app lock PIN hash, and camouflage icon selection.</li>
+<li><strong>Pain & Migraine Journal (opt-in):</strong> Pain records (date, intensity on your own 0–10 self-rating, body locations, pain type, impact on the day, triggers such as during sex — hidden in <strong>Simple Mode</strong> — medication and relief, optional note) and menstrual-migraine records (aura, duration, intensity, medication and relief, optional note).</li>
+<li><strong>Heavy Bleeding Details:</strong> Optional per-day details of your period — number of pads and tampons, clot size, and whether protection had to be changed hourly (flooding).</li>
+<li><strong>Visit Pack:</strong> The visit date and title, your questions for the doctor (including questions you add yourself), and free-text notes made before and after the visit.</li>
+<li><strong>Mood Journal (opt-in):</strong> Your free-text answers to the daily mood prompts.</li>
+<li><strong>Menopause Status & Screening Reminders:</strong> The self-confirmed menopause status, your planned check-up (name and date) and its reminder setting.</li>
+<li><strong>Postpartum Mode:</strong> The date of birth you enter, your lochia records (colour, your own light–moderate–heavy amount, whether protection soaked through within an hour), your feeding/pumping records (kind and optional minutes) and the reference date of the planned postnatal check with its reminder setting. Record keeping only — the app draws no conclusion from any of it.</li>
+<li><strong>Pregnancy Plan & Checklists:</strong> Which checklist items you ticked (documents, hospital bag, questions for the doctor). The item lists and the WHO reference schedule are fixed content, not data about you.</li>
+<li><strong>Patterns in Your Records:</strong> The correlations screen computes counting statistics on your own device from logs you already have (symptoms, period starts). The findings are not stored and are never transmitted; only a Premium flag (unlocked or not) is kept.</li>
 </ul>
 <hr>
 <h2>4. On-Device Security & Architecture</h2>
@@ -408,7 +416,7 @@ footer {
 <li><strong>Data Processed:</strong> The Google Mobile Ads SDK may process pseudonymous device identifiers (such as the Google Advertising ID / GAID), coarse location derived from IP address, app interaction metrics, and basic technical diagnostic telemetry in accordance with Google's Privacy Policy and Play Data Disclosure.</li>
 <li><strong>Privacy & Consent (UMP):</strong> In regions where consent is legally required (such as the European Economic Area and the United Kingdom), the Google User Messaging Platform (UMP) consent dialog is displayed to obtain required regulatory consent prior to making any ad requests.</li>
 <li><strong>Strict Health Data Barrier:</strong> No reproductive health data, cycle logs, intimate activity, symptoms, or personal health notes are ever transmitted to or shared with Google AdMob or advertising partners.</li>
-<li><strong>Ad Removal:</strong> Users who purchase the "Remove Ads" one-time purchase or maintain an active Aylin Premium subscription have all advertising SDK calls completely and permanently disabled.</li>
+<li><strong>Ad Removal:</strong> Users who purchase the "Remove Ads" one-time purchase or maintain an active Aylin Premium subscription receive no advertisement requests (all banner, interstitial, and rewarded ad requests are permanently disabled).</li>
 </ul>
 <h3>5.2 Google Play In-App Billing</h3>
 <ul>
@@ -421,46 +429,20 @@ footer {
 <li><strong>How It Works:</strong> Cloud backup is completely optional and disabled by default. If you choose to enable it, Aylin connects to your personal Google Drive account via Google Sign-In and stores backup files strictly within the hidden application data folder (<code>appDataFolder</code>).</li>
 <li><strong>Encryption:</strong> Backup archives are encrypted using AES-GCM before upload. Automatic backups are encrypted with a device-derived key; manual backups are protected with a user-chosen password. omniport has no access to your Google account, Drive files, or encryption passwords.</li>
 </ul>
-<h3>5.4 Google Health Connect (Optional)</h3>
-<ul>
-<li><strong>Purpose:</strong> Allows two-way synchronization of health, menstrual, and vital measurements with other health apps on your device that support Google Health Connect.</li>
-<li><strong>Granular Control:</strong> Integration is completely optional and disabled by default. You grant or deny read and write permissions individually for each supported data type via the Android system permission interface.</li>
-<li><strong>Supported Data Types:</strong></li>
-<li><em>Menstruation Flow & Periods:</em> Read and write bleeding intensity and period duration.</li>
-<li><em>Basal Body Temperature:</em> Read and write morning temperature logs.</li>
-<li><em>Body Weight:</em> Read and write weight records.</li>
-<li><em>Sleep Duration:</em> Read-only import of sleep session duration into daily metrics (Aylin does not write sleep sessions).</li>
-<li><em>Cervical Mucus & Ovulation Tests:</em> Read and write fertility indicators (opt-in).</li>
-<li><em>Sexual Activity:</em> Read and write intimacy timing (opt-in, disabled by default, and suppressed in Simple Mode).</li>
-</ul>
 <hr>
-<h2>6. Health Connect Policy & Limited Use Disclosure</h2>
-<p>Aylin's use of information received from Health Connect adheres to the <strong>Google Health Connect Permissions Policy</strong>, including the <strong>Limited Use</strong> requirements:</p>
-<ol>
-<li><strong>User-Facing Functionality Only:</strong> We use data accessed through Health Connect exclusively to provide and improve user-facing features within Aylin, specifically calculating cycle lengths, predicting upcoming periods and ovulation, and visualizing wellness trends.</li>
-<li><strong>No Third-Party Transfers:</strong> We do not transfer Health Connect data to third parties, except where strictly required to provide user-facing features with your consent, to comply with applicable law, or as part of a corporate reorganization or merger where user consent is obtained.</li>
-<li><strong>No Advertising:</strong> Health Connect data is never used or transferred to third parties for advertising purposes, including personalized advertising, interest-based targeting, or retargeting.</li>
-<li><strong>No Sale of Health Data:</strong> We never sell, license, or monetize Health Connect data under any circumstances.</li>
-<li><strong>No AI/ML Training:</strong> Health Connect data is never used to train, retrain, or fine-tune general artificial intelligence (AI) or machine learning models.</li>
-<li><strong>No Human Access:</strong> Human access to Health Connect data is strictly prohibited unless:</li>
-</ol>
-<ul>
-<li>We have obtained your explicit consent to inspect specific data for technical troubleshooting;</li>
-<li>It is necessary for security purposes (such as investigating security vulnerabilities); or</li>
-<li>It is required to comply with mandatory applicable law.</li>
-</ul>
+<h2>6. Health Connect & Health Data Synchronization</h2>
+<p>Aylin does not integrate with Google Health Connect, requests no <code>android.permission.health.*</code> permissions, and does not read from or write data to Google Health Connect.</p>
 <hr>
-<h2>7. Children's Privacy</h2>
-<p>Aylin is designed for individuals seeking to monitor their menstrual and reproductive cycles. The app is <strong>not directed to children under 13 years of age</strong>.</p>
-<p>We do not knowingly collect, request, or solicit personal data from children under 13 years of age. If you believe that a minor under 13 has entered personal data without parental or guardian consent, please contact us at waw4303@gmail.com so that we may provide guidance on wiping all application data from the device.</p>
+<h2>7. Age Requirement & Children's Privacy</h2>
+<p>Aylin is intended for adults aged <strong>18 years and older</strong> and is <strong>not directed to children or minors under 18 years of age</strong>.</p>
+<p>We do not knowingly collect, request, or solicit personal data from anyone under 18 years of age. If you believe that a minor under 18 has entered personal data on a device, please contact us at waw4303@gmail.com so that we may provide guidance on wiping all application data from the device.</p>
 <hr>
 <h2>8. Data Retention, Export, and Complete Deletion</h2>
 <p>You retain full ownership and control over your data retention schedule:</p>
 <ul>
 <li><strong>Local Retention:</strong> Your health logs remain stored on your physical device until you delete individual entries, perform a complete data wipe, or uninstall the application.</li>
 <li><strong>Export Formats:</strong> You may export your logs at any time as an encrypted Aylin archive, a standard CSV file, an iCalendar (.ics) file, or generate a PDF summary for your healthcare provider.</li>
-<li><strong>Complete In-App Data Wipe ("Delete All Data"):</strong> Navigating to Settings and selecting "Delete all data" immediately and irreversibly destroys the local SQLCipher database, purges Keystore encryption keys, clears local preferences, and resets the application.</li>
-<li><strong>Health Connect Revocation & Purge:</strong> You can disconnect Health Connect at any time via Settings or Android system settings. Selecting "Disconnect & delete synced data" purges records previously written by Aylin from the Health Connect repository.</li>
+<li><strong>Complete In-App Data Wipe ("Delete All Data"):</strong> Navigating to Settings > Backup and selecting "Delete all data" clears the local SQLCipher database, local preferences, and app files via Android's application data wipe (and optionally deletes Aylin backups stored in your Google Drive AppData folder if you select that option).</li>
 </ul>
 <hr>
 <h2>9. Your Legal Rights (GDPR, UK GDPR, and CCPA/CPRA)</h2>
@@ -470,7 +452,7 @@ footer {
 <li><strong>Right of Access & Portability:</strong> You can access all your logged records directly within the app screens or export them into open CSV, ICS, or PDF formats.</li>
 <li><strong>Right to Rectification:</strong> You can edit or correct any past cycle date, symptom, or note directly in the Day Log calendar view.</li>
 <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> You can delete individual log entries or execute the in-app "Delete all data" command to permanently destroy all records.</li>
-<li><strong>Right to Withdraw Consent:</strong> Where processing relies on consent (e.g., UMP ad personalization, Health Connect sync, Google Drive backup), you can withdraw consent at any time via application settings or Android system settings.</li>
+<li><strong>Right to Withdraw Consent:</strong> Where processing relies on consent (e.g., UMP ad personalization, Google Drive backup), you can withdraw consent at any time via application settings or Android system settings.</li>
 <li><strong>Contacting a Supervisory Authority:</strong> You have the right to lodge a complaint with your national data protection supervisory authority.</li>
 </ul>
 <h3>9.2 California Residents (CCPA / CPRA)</h3>
@@ -485,7 +467,7 @@ footer {
 <h2>10. Consistency with Google Play Data Safety</h2>
 <p>Our disclosures in this Privacy Policy are fully aligned with the <strong>Google Play Data Safety</strong> declaration for Aylin:</p>
 <ul>
-<li><strong>Health & Fitness Data:</strong> Stored locally on-device in an encrypted database; transferred externally only if the user explicitly enables Google Drive cloud backup or Google Health Connect sync.</li>
+<li><strong>Health & Fitness Data:</strong> Stored locally on-device in an encrypted database; transferred externally only if the user explicitly enables optional Google Drive cloud backup.</li>
 <li><strong>Financial Information:</strong> Managed exclusively by Google Play Billing for in-app purchases and subscriptions.</li>
 <li><strong>Device Identifiers:</strong> Pseudonymous advertising identifiers processed strictly by Google Mobile Ads / UMP for advertising delivery to non-paying users.</li>
 <li><strong>Encryption in Transit & at Rest:</strong> All data stored at rest is encrypted with AES-256 (SQLCipher / Keystore). All optional cloud communications (Drive, Billing, Ads) utilize HTTPS/TLS encryption in transit.</li>

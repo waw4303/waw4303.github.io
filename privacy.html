@@ -41,22 +41,26 @@
 
   <h1>Політика конфіденційності</h1>
   <p class="meta">Застосунок <strong>CakeDay</strong> (<code>com.smartreminders.app</code>) для Android<br>
-  Чинна з 19 вересня 2026 року</p>
+  Чинна з 6 грудня 2026 року</p>
 
   <p>Ця політика пояснює, які дані обробляє застосунок CakeDay, де вони зберігаються і хто має до них доступ. Ми намагалися написати її так, щоб її можна було прочитати без юридичної освіти.</p>
 
   <h2>Коротко</h2>
   <ul>
-    <li>Усі дані, які ви вносите, зберігаються <strong>на вашому пристрої</strong>.</li>
-    <li>У нас <strong>немає серверів</strong>, куди ці дані надсилаються. Ми не маємо до них доступу.</li>
-    <li>Ми <strong>не продаємо</strong> і не передаємо ваші дані третім особам.</li>
-    <li>Застосунок <strong>не використовує аналітику</strong> й не відстежує вашу поведінку.</li>
-    <li>Резервна копія створюється лише за вашою згодою і лише <strong>у ваш власний Google Drive</strong>.</li>
+    <li>Усі ваші особисті записи (імена, дати, фото, завдання, списки подарунків) зберігаються <strong>локально на вашому пристрої</strong>.</li>
+    <li>У розробника <strong>немає власних серверів</strong>; ми не маємо доступу до ваших записів, <strong>не продаємо</strong> ваші дані й <strong>не використовуємо власну аналітику</strong>.</li>
+    <li>Застосунок працює лише з трьома зовнішніми сервісами Google:
+      <ul>
+        <li><strong>Google AdMob</strong> — у безкоштовній версії (може обробляти рекламний ідентифікатор <code>AD_ID</code>, технічні дані пристрою й застосунку та приблизне місцезнаходження за IP; для користувачів у ЄЕЗ та Великій Британії запитується згода через Google UMP);</li>
+        <li><strong>Google Play Billing</strong> — обробка та перевірка разової покупки CakeDay Pro;</li>
+        <li><strong>Добровільне резервне копіювання у ваш власний Google Drive</strong> — вимкнено за замовчуванням; працює лише після вашого входу та ввімкнення, обмежено дозволом <code>drive.file</code>.</li>
+      </ul>
+    </li>
   </ul>
 
   <h2>Які дані ви вносите</h2>
 
-  <p>Застосунок працює з даними, які ви додаєте самостійно або імпортуєте з телефонної книги:</p>
+  <p>Застосунок працює з даними, які ви додаєте вручну або відновлюєте з резервної копії (у попередніх версіях до <code>1.0.26</code> дані також могли імпортуватися з телефонної книги):</p>
 
   <table>
     <tr><th>Тип даних</th><th>Що саме</th></tr>
@@ -73,7 +77,7 @@
 
   <table>
     <tr><th>Дозвіл</th><th>Призначення</th></tr>
-    <tr><td><code>READ_CONTACTS</code></td><td>Щоб імпортувати дні народження з телефонної книги за вашим запитом. Імпортовані дані залишаються на пристрої й нікуди не надсилаються. Дозвіл необов'язковий — ви можете вносити контакти вручну.</td></tr>
+    <tr><td><code>READ_CONTACTS</code></td><td><strong>Повністю видалено починаючи з версії <code>1.0.27</code></strong> разом із функцією імпорту з телефонної книги. У попередніх версіях до <code>1.0.26</code> цей дозвіл був необов'язковим і використовувався лише локально за запитом користувача для імпорту днів народження з телефонної книги; дані нікуди не надсилалися.</td></tr>
     <tr><td><code>POST_NOTIFICATIONS</code></td><td>Щоб показувати нагадування про події.</td></tr>
     <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Щоб нагадування про події, дні народження та щоденні завдання спрацьовували гарантовано точно в обрану вами хвилину, навіть під час режиму енергозбереження (Doze).</td></tr>
     <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Щоб відновити розклад нагадувань після перезавантаження телефона.</td></tr>
@@ -81,6 +85,7 @@
     <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Для показу реклами, резервного копіювання та перевірки покупок.</td></tr>
     <tr><td><code>WRITE_EXTERNAL_STORAGE</code></td><td>Щоб зберегти листівку-привітання у вашу галерею (для Android 9 і нижче).</td></tr>
     <tr><td><code>com.android.vending.BILLING</code></td><td>Для оформлення разової покупки CakeDay Pro.</td></tr>
+    <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Використовується сервісом <strong>Google AdMob</strong> у безкоштовній версії для показу реклами (з урахуванням вибору згоди через Google UMP у ЄЕЗ та Великій Британії й налаштувань рекламного ідентифікатора пристрою).</td></tr>
   </table>
 
   <h2>Резервне копіювання у Google Drive</h2>
@@ -98,16 +103,18 @@
   <p>Безкоштовна версія застосунку показує рекламу через <strong>Google AdMob</strong>. Для показу реклами Google може збирати та обробляти:</p>
 
   <ul>
-    <li>рекламний ідентифікатор пристрою (Advertising ID);</li>
+    <li>рекламний ідентифікатор пристрою (Advertising ID, <code>AD_ID</code>);</li>
     <li>технічні дані про пристрій і застосунок;</li>
     <li>приблизне місцезнаходження, визначене за IP-адресою.</li>
   </ul>
 
   <p>Ці дані обробляє Google відповідно до власної політики конфіденційності: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
 
+  <p>Для користувачів у Європейській економічній зоні (ЄЕЗ) та Великій Британії застосунок запитує згоду відповідно до вимог GDPR через платформу керування згодою <strong>Google UMP</strong> (User Messaging Platform).</p>
+
   <p>Ви можете керувати персоналізацією реклами в налаштуваннях Android: <em>Налаштування → Google → Реклама</em>. Там можна скинути або вимкнути рекламний ідентифікатор.</p>
 
-  <p>Користувачі, які придбали <strong>CakeDay Pro</strong>, рекламу не бачать.</p>
+  <p>Під час безкоштовного пробного періоду та для користувачів, які придбали <strong>CakeDay Pro</strong>, реклама не показується.</p>
 
   <h2>Покупки</h2>
 
@@ -116,10 +123,9 @@
   <h2>Чого ми не робимо</h2>
 
   <ul>
-    <li>Не збираємо статистику використання застосунку.</li>
-    <li>Не використовуємо сторонніх аналітичних або трекінгових бібліотек.</li>
-    <li>Не передаємо і не продаємо ваші дані третім особам.</li>
-    <li>Не надсилаємо ваші контакти, дати чи нотатки на жоден сервер.</li>
+    <li>Ми <strong>не продаємо</strong> ваші дані.</li>
+    <li>Ми <strong>не ведемо власну аналітику</strong> й не використовуємо окремих аналітичних трекерів для відстеження вашої поведінки в застосунку (технічні дані для показу реклами в безкоштовній версії обробляє лише Google AdMob).</li>
+    <li>Ми <strong>не надсилаємо</strong> ваші контакти, дати, фото, завдання чи нотатки на сервери розробника (резервна копія у ваш особистий Google Drive створюється лише за вашим явним ввімкненням).</li>
   </ul>
 
   <h2>Діти</h2>
@@ -149,30 +155,36 @@
   <hr>
 
   <h1 id="english">Privacy Policy (English)</h1>
-  <p class="meta">CakeDay (<code>com.smartreminders.app</code>) for Android — effective 19 September 2026</p>
+  <p class="meta">CakeDay (<code>com.smartreminders.app</code>) for Android — effective 6 December 2026</p>
 
-  <p>CakeDay stores everything you enter <strong>locally on your device</strong>. We operate no servers and have no access to your data. We do not sell or share your data, and the app contains no analytics or tracking libraries.</p>
+  <p>All your personal entries (names, dates, photos, tasks, and gift lists) are stored <strong>locally on your device</strong>. The developer operates no servers and has no access to your records; we <strong>do not sell</strong> your data, <strong>do not run our own analytics</strong> (in the free version, technical data for displaying ads is processed only by Google AdMob), and <strong>never send</strong> your contacts, dates, photos, tasks, or notes to developer servers (a backup to your personal Google Drive is created only if you explicitly enable it).</p>
+  <p>The app interacts only with three external Google services:</p>
+  <ul>
+    <li><strong>Google AdMob</strong> in the free version (may process your advertising ID <code>AD_ID</code>, technical device and app data, and approximate location derived from your IP address; for users in the EEA and the UK, consent is requested via Google UMP);</li>
+    <li><strong>Google Play Billing</strong> (processes and verifies the one-time CakeDay Pro purchase);</li>
+    <li><strong>Optional backup to your own Google Drive</strong> (off by default; works only after you sign in and enable it, restricted strictly to the <code>drive.file</code> scope).</li>
+  </ul>
 
   <h3>Data you enter</h3>
-  <p>Names, photos, groups and notes for contacts; birthdays, anniversaries and other dates; tasks; gift list items; app settings. All of it lives in a local database and is deleted when you uninstall the app.</p>
+  <p>You add data manually or restore it from a backup (in earlier versions up to <code>1.0.26</code>, birthdays could also be imported from your phone book): names, photos, groups, and notes for contacts; birthdays, anniversaries, and other dates; tasks; gift list items; and app settings. All of it lives in a local database on your device and is deleted when you uninstall the app.</p>
 
   <h3>Permissions</h3>
-  <p><code>READ_CONTACTS</code> is used only to import birthdays from your phone book at your request, and is optional. <code>POST_NOTIFICATIONS</code> and <code>SCHEDULE_EXACT_ALARM</code> (to trigger birthday and task alerts at the exact minute specified, even during device Doze mode) deliver reminders reliably. <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code> and <code>VIBRATE</code> deliver reminders on time and restore them after reboot. <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> support ads, backup and purchase checks. <code>WRITE_EXTERNAL_STORAGE</code> saves a greeting card to your gallery when you ask for one (on Android 9 and below). <code>com.android.vending.BILLING</code> handles the one-time CakeDay Pro purchase.</p>
+  <p><code>READ_CONTACTS</code> has been <strong>completely removed starting in version <code>1.0.27</code></strong> along with the phone book import feature (in earlier versions up to <code>1.0.26</code>, it was optional and used only locally at your request to import birthdays from your phone book; imported data never left your device). <code>POST_NOTIFICATIONS</code> and <code>SCHEDULE_EXACT_ALARM</code> (to trigger birthday, event, and daily task alerts at the exact minute specified, even during device Doze mode) deliver reminders reliably. <code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code> and <code>VIBRATE</code> deliver reminders on time and restore them after reboot. <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> support ads, backup and purchase checks. <code>WRITE_EXTERNAL_STORAGE</code> saves a greeting card to your gallery when you ask for one (on Android 9 and below). <code>com.android.vending.BILLING</code> handles the one-time CakeDay Pro purchase. <code>com.google.android.gms.permission.AD_ID</code> is used by <strong>Google AdMob</strong> in the free version to display ads (subject to Google UMP consent in the EEA and the UK and your device advertising ID settings).</p>
 
   <h3>Google Drive backup</h3>
-  <p>Off by default. If you enable it and sign in, your data is backed up to a visible folder named "CakeDay" in <strong>your own</strong> Google Drive (using the <code>drive.file</code> scope, restricted strictly to files created by the app). We cannot access your Drive or read other files. You can view or delete the backup folder at any time directly in Google Drive or via the app.</p>
+  <p>Off by default. If you enable it and sign in, your data is backed up to a visible folder named "CakeDay" in <strong>your own</strong> Google Drive (using the <code>drive.file</code> scope, restricted strictly to files created by the app). We cannot access your Drive or read or modify other files. You can view or delete the backup folder at any time directly in Google Drive or via the app.</p>
 
   <h3>Advertising</h3>
-  <p>The free version shows ads through <strong>Google AdMob</strong>, which may collect your device advertising ID, technical device and app data, and coarse location derived from your IP address, under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. You can reset or disable your advertising ID in Android settings under <em>Settings → Google → Ads</em>. CakeDay Pro owners see no ads.</p>
+  <p>The free version shows ads through <strong>Google AdMob</strong>, which may collect and process your device advertising ID (<code>AD_ID</code>), technical device and app data, and coarse location derived from your IP address, under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. For users in the European Economic Area (EEA) and the UK, GDPR consent is requested through <strong>Google UMP</strong> (User Messaging Platform). You can reset or disable your advertising ID in Android settings under <em>Settings → Google → Ads</em>. No ads are shown during the free trial period or to <strong>CakeDay Pro</strong> owners.</p>
 
   <h3>Purchases</h3>
-  <p>CakeDay Pro is a <strong>one-time purchase</strong>, not a subscription, and is processed entirely by <strong>Google Play Billing</strong>. We never receive or store your card details; we only see whether the purchase is present.</p>
+  <p>CakeDay Pro is a <strong>one-time purchase</strong>, not a subscription, and is processed entirely by <strong>Google Play Billing</strong>. We never receive or store your card details; we only see whether the purchase is present to unlock the corresponding features.</p>
 
   <h3>Children</h3>
   <p>The app is not intended for children under 13, and we do not knowingly collect their personal data.</p>
 
   <h3>Your rights</h3>
-  <p>Delete individual entries in the app, or uninstall it to erase all local data. Delete your backup folder ("CakeDay") through Google Drive or the app. Since we hold no data on our servers, there is nothing for us to delete on your behalf.</p>
+  <p>Delete individual entries in the app, or uninstall it to erase all local data. Delete your backup folder ("CakeDay") through Google Drive or the app. Since we hold no data on our servers, there is nothing for us to delete on your behalf. If this policy changes, we will update the effective date above; material changes will be shown in the app.</p>
 
   <h3>Contact</h3>
   <p><a href="mailto:waw4303@gmail.com">waw4303@gmail.com</a></p>

@@ -41,18 +41,19 @@
 
   <h1>Політика конфіденційності</h1>
   <p class="meta">Застосунок <strong>CakeDay</strong> (<code>com.smartreminders.app</code>) для Android<br>
-  Чинна з 6 грудня 2026 року</p>
+  Чинна з 12 грудня 2026 року</p>
 
   <p>Ця політика пояснює, які дані обробляє застосунок CakeDay, де вони зберігаються і хто має до них доступ. Ми намагалися написати її так, щоб її можна було прочитати без юридичної освіти.</p>
 
   <h2>Коротко</h2>
   <ul>
     <li>Усі ваші особисті записи (імена, дати, фото, завдання, списки подарунків) зберігаються <strong>локально на вашому пристрої</strong>.</li>
-    <li>У розробника <strong>немає власних серверів</strong>; ми не маємо доступу до ваших записів, <strong>не продаємо</strong> ваші дані й <strong>не використовуємо власну аналітику</strong>.</li>
-    <li>Застосунок працює лише з трьома зовнішніми сервісами Google:
+    <li>У розробника <strong>немає власних серверів</strong>; ми не маємо доступу до ваших записів і <strong>не продаємо</strong> ваші дані (знеособлена статистика використання збирається лише в обсязі, описаному нижче).</li>
+    <li>Застосунок працює лише з чотирма зовнішніми сервісами Google:
       <ul>
-        <li><strong>Google AdMob</strong> — у безкоштовній версії (може обробляти рекламний ідентифікатор <code>AD_ID</code>, технічні дані пристрою й застосунку та приблизне місцезнаходження за IP; для користувачів у ЄЕЗ та Великій Британії запитується згода через Google UMP);</li>
+        <li><strong>Google AdMob</strong> — у безкоштовній версії (може обробляти рекламний ідентифікатор <code>AD_ID</code>, технічні дані пристрою й застосунку та приблизне місцезнаходження за IP; для користувачів у ЄЕЗ, Великій Британії та Швейцарії запитується згода через Google UMP);</li>
         <li><strong>Google Play Billing</strong> — обробка та перевірка разової покупки CakeDay Pro;</li>
+        <li><strong>Google Analytics for Firebase</strong> — збір знеособленої статистики використання застосунку й надійності нагадувань без імен, дат, нотаток і рекламного ідентифікатора (у ЄЕЗ, Великій Британії та Швейцарії — лише за вашою згодою);</li>
         <li><strong>Добровільне резервне копіювання у ваш власний Google Drive</strong> — вимкнено за замовчуванням; працює лише після вашого входу та ввімкнення, обмежено дозволом <code>drive.file</code>.</li>
       </ul>
     </li>
@@ -85,7 +86,7 @@
     <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Для показу реклами, резервного копіювання та перевірки покупок.</td></tr>
     <tr><td><code>WRITE_EXTERNAL_STORAGE</code></td><td>Щоб зберегти листівку-привітання у вашу галерею (для Android 9 і нижче).</td></tr>
     <tr><td><code>com.android.vending.BILLING</code></td><td>Для оформлення разової покупки CakeDay Pro.</td></tr>
-    <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Використовується сервісом <strong>Google AdMob</strong> у безкоштовній версії для показу реклами (з урахуванням вибору згоди через Google UMP у ЄЕЗ та Великій Британії й налаштувань рекламного ідентифікатора пристрою).</td></tr>
+    <tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Використовується сервісом <strong>Google AdMob</strong> у безкоштовній версії для показу реклами (з урахуванням вибору згоди через Google UMP у ЄЕЗ, Великій Британії та Швейцарії й налаштувань рекламного ідентифікатора пристрою).</td></tr>
   </table>
 
   <h2>Резервне копіювання у Google Drive</h2>
@@ -110,11 +111,29 @@
 
   <p>Ці дані обробляє Google відповідно до власної політики конфіденційності: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>.</p>
 
-  <p>Для користувачів у Європейській економічній зоні (ЄЕЗ) та Великій Британії застосунок запитує згоду відповідно до вимог GDPR через платформу керування згодою <strong>Google UMP</strong> (User Messaging Platform).</p>
+  <p>Для користувачів у Європейській економічній зоні (ЄЕЗ), Великій Британії та Швейцарії застосунок запитує згоду відповідно до вимог GDPR через платформу керування згодою <strong>Google UMP</strong> (User Messaging Platform).</p>
 
   <p>Ви можете керувати персоналізацією реклами в налаштуваннях Android: <em>Налаштування → Google → Реклама</em>. Там можна скинути або вимкнути рекламний ідентифікатор.</p>
 
   <p>Під час безкоштовного пробного періоду та для користувачів, які придбали <strong>CakeDay Pro</strong>, реклама не показується.</p>
+
+  <h2>Знеособлена статистика використання</h2>
+
+  <p>Застосунок використовує <strong>Google Analytics for Firebase</strong> (Google обробляє дані як постачальник послуг). У Європейській економічній зоні, Великій Британії та Швейцарії статистика збирається лише після вашої згоди у вікні згоди Google на першому запуску (його показують усім у цих регіонах, зокрема в пробному періоді та власникам Pro); до відповіді, без мережі або в разі відмови до Firebase нічого не надсилається. У цих регіонах ви можете будь-коли змінити чи відкликати свій вибір у меню <em>Налаштування → Параметри конфіденційності</em>, після чого збір припиняється. В інших країнах збір увімкнений за замовчуванням, і окремого перемикача в застосунку немає. Мета — зрозуміти, як користуються застосунком, на якому кроці люди зупиняються, чи вчасно доходять нагадування, і покращувати застосунок.</p>
+
+  <p>Сам застосунок надсилає лише тип дії або стан без вашого вмісту:</p>
+
+  <ul>
+    <li><strong>відкриті екрани:</strong> Головна, Календар, Листівки, Налаштування, форма запису, екран Pro, резервна копія, довідка про звуки, редактор листівки;</li>
+    <li><strong>дії в застосунку:</strong> відкриття форми створення й створення першого запису; відповідь на запит дозволу на сповіщення; доставка й відкриття нагадування та наскільки воно запізнилося; спосіб поділитися привітанням (копіювання, WhatsApp, Telegram, «Поділитися»), збереження чи надсилання листівки-картинки; результат спроби покупки Pro (куплено, скасовано, помилка, очікує); результат резервного копіювання чи відновлення (успіх, помилка); натискання кнопок виправлення налаштувань надійності;</li>
+    <li><strong>стан налаштувань пристрою для цього застосунку:</strong> чи ввімкнені сповіщення, точні будильники, необмежений режим батареї та чи не обмежена робота у фоні (так або ні).</li>
+  </ul>
+
+  <p>Firebase автоматично збирає псевдонімний ідентифікатор екземпляра застосунку (не пов'язаний з вашим іменем), події першого запуску й сесій, версію застосунку, модель пристрою й версію Android, мову, приблизне місцезнаходження (країна або регіон), визначене Google за IP-адресою, а також події покупок у застосунку (товар і ціна) через Google Play.</p>
+
+  <p>Ми <strong>не надсилаємо</strong> в аналітику імена, дати, фото, контакти, нотатки, завдання, тексти привітань і вміст резервних копій. Для аналітики вимкнено рекламний ідентифікатор (<code>AD_ID</code>), Android ID (SSAID), автоматичне відстеження екранів і рекламну персоналізацію; аналітичні дані не використовуються для реклами.</p>
+
+  <p>Дані передаються в зашифрованому вигляді (TLS) і обробляються Google згідно з його політикою конфіденційності: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a>. Ідентифікатор екземпляра скидається під час очищення даних застосунку або його видалення.</p>
 
   <h2>Покупки</h2>
 
@@ -124,7 +143,7 @@
 
   <ul>
     <li>Ми <strong>не продаємо</strong> ваші дані.</li>
-    <li>Ми <strong>не ведемо власну аналітику</strong> й не використовуємо окремих аналітичних трекерів для відстеження вашої поведінки в застосунку (технічні дані для показу реклами в безкоштовній версії обробляє лише Google AdMob).</li>
+    <li>Ми <strong>не передаємо в аналітику</strong> ваші імена, дати, фото, контакти, нотатки, завдання, тексти привітань чи вміст резервних копій і не використовуємо дані аналітики для реклами; знеособлена статистика використання збирається лише в обсязі, описаному в розділі «Знеособлена статистика використання».</li>
     <li>Ми <strong>не надсилаємо</strong> ваші контакти, дати, фото, завдання чи нотатки на сервери розробника (резервна копія у ваш особистий Google Drive створюється лише за вашим явним ввімкненням).</li>
   </ul>
 
@@ -155,13 +174,14 @@
   <hr>
 
   <h1 id="english">Privacy Policy (English)</h1>
-  <p class="meta">CakeDay (<code>com.smartreminders.app</code>) for Android — effective 6 December 2026</p>
+  <p class="meta">CakeDay (<code>com.smartreminders.app</code>) for Android — effective 12 December 2026</p>
 
-  <p>All your personal entries (names, dates, photos, tasks, and gift lists) are stored <strong>locally on your device</strong>. The developer operates no servers and has no access to your records; we <strong>do not sell</strong> your data, <strong>do not run our own analytics</strong> (in the free version, technical data for displaying ads is processed only by Google AdMob), and <strong>never send</strong> your contacts, dates, photos, tasks, or notes to developer servers (a backup to your personal Google Drive is created only if you explicitly enable it).</p>
-  <p>The app interacts only with three external Google services:</p>
+  <p>All your personal entries (names, dates, photos, tasks, and gift lists) are stored <strong>locally on your device</strong>. The developer operates no servers and has no access to your records; we <strong>do not sell</strong> your data, <strong>never send</strong> your contacts, dates, photos, tasks, or notes to developer servers (a backup to your personal Google Drive is created only if you explicitly enable it), and collect usage statistics only to the extent described in the "Usage analytics" section below.</p>
+  <p>The app interacts only with four external Google services:</p>
   <ul>
-    <li><strong>Google AdMob</strong> in the free version (may process your advertising ID <code>AD_ID</code>, technical device and app data, and approximate location derived from your IP address; for users in the EEA and the UK, consent is requested via Google UMP);</li>
+    <li><strong>Google AdMob</strong> in the free version (may process your advertising ID <code>AD_ID</code>, technical device and app data, and approximate location derived from your IP address; for users in the EEA, the UK, and Switzerland, consent is requested via Google UMP);</li>
     <li><strong>Google Play Billing</strong> (processes and verifies the one-time CakeDay Pro purchase);</li>
+    <li><strong>Google Analytics for Firebase</strong> (collects pseudonymous app usage and reminder reliability statistics without names, dates, notes, or advertising IDs; in the EEA, the UK, and Switzerland, only with your consent);</li>
     <li><strong>Optional backup to your own Google Drive</strong> (off by default; works only after you sign in and enable it, restricted strictly to the <code>drive.file</code> scope).</li>
   </ul>
 
@@ -175,7 +195,19 @@
   <p>Off by default. If you enable it and sign in, your data is backed up to a visible folder named "CakeDay" in <strong>your own</strong> Google Drive (using the <code>drive.file</code> scope, restricted strictly to files created by the app). We cannot access your Drive or read or modify other files. You can view or delete the backup folder at any time directly in Google Drive or via the app.</p>
 
   <h3>Advertising</h3>
-  <p>The free version shows ads through <strong>Google AdMob</strong>, which may collect and process your device advertising ID (<code>AD_ID</code>), technical device and app data, and coarse location derived from your IP address, under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. For users in the European Economic Area (EEA) and the UK, GDPR consent is requested through <strong>Google UMP</strong> (User Messaging Platform). You can reset or disable your advertising ID in Android settings under <em>Settings → Google → Ads</em>. No ads are shown during the free trial period or to <strong>CakeDay Pro</strong> owners.</p>
+  <p>The free version shows ads through <strong>Google AdMob</strong>, which may collect and process your device advertising ID (<code>AD_ID</code>), technical device and app data, and coarse location derived from your IP address, under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. For users in the European Economic Area (EEA), the UK, and Switzerland, GDPR consent is requested through <strong>Google UMP</strong> (User Messaging Platform). You can reset or disable your advertising ID in Android settings under <em>Settings → Google → Ads</em>. No ads are shown during the free trial period or to <strong>CakeDay Pro</strong> owners.</p>
+
+  <h3>Usage analytics</h3>
+  <p>The app uses <strong>Google Analytics for Firebase</strong> (Google processes the data as a service provider). In the European Economic Area, the United Kingdom, and Switzerland, CakeDay collects usage statistics only after you grant consent in the in-app Google consent dialog shown on first launch (shown to everyone in these regions, including during the trial period and to Pro owners); nothing is sent to Firebase before you respond, while offline, or if you decline. In these regions, you can change or withdraw your choice at any time in <em>Settings → Privacy choices</em>, after which collection stops. In other countries, collection is enabled by default, and there is no separate in-app toggle. Its purpose is to understand how the app is used, where users stop, and whether reminders arrive on time, so we can improve the app.</p>
+  <p>The app sends only the action type or state, without any content:</p>
+  <ul>
+    <li><strong>screens opened:</strong> Home, Calendar, Cards, Settings, entry form, Pro screen, backup, sound help, and card editor;</li>
+    <li><strong>in-app actions:</strong> opening the creation form and creating the first entry; responding to the notification permission prompt; reminder delivery, opening, and how late it was; greeting sharing method (copy, WhatsApp, Telegram, "Share") and saving or sending an image card; Pro purchase attempt result (purchased, cancelled, error, pending); backup or restore result (success, error); tapping reliability settings fix buttons;</li>
+    <li><strong>app-specific device settings state:</strong> whether notifications, exact alarms, unrestricted battery mode, and unrestricted background work are enabled (yes or no).</li>
+  </ul>
+  <p>Firebase automatically collects a pseudonymous app instance ID (not linked to your name), first-launch and session events, app version, device model and Android version, language, approximate location (country or region) determined by Google from your IP address, and in-app purchase events (item and price) through Google Play.</p>
+  <p>We <strong>do not send</strong> names, dates, photos, contacts, notes, tasks, greeting texts, or backup contents to analytics. Advertising ID (<code>AD_ID</code>), Android ID (SSAID), automatic screen tracking, and ad personalization are disabled for analytics; analytics data is not used for advertising.</p>
+  <p>Data is transmitted encrypted (TLS) and processed by Google under <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. The instance identifier is reset when clearing app data or uninstalling the app.</p>
 
   <h3>Purchases</h3>
   <p>CakeDay Pro is a <strong>one-time purchase</strong>, not a subscription, and is processed entirely by <strong>Google Play Billing</strong>. We never receive or store your card details; we only see whether the purchase is present to unlock the corresponding features.</p>
